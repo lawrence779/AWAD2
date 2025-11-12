@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retrieve Patient - Iganga Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"></head>
+<body>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+    }
+    .hero-image {
+      background: url('iganga.png') no-repeat center center;
+      background-size: cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+    .overlay {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .card {
+      border: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    textarea {
+      resize: none;
+    }
+    .signature {
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .signature-line {
+      width: 200px;
+      border-top: 1px solid #000;
+      text-align: center;
+      margin-top: 5px;
+    }
+    footer {
+      background-color: #0d6efd;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Iganga Hospital</a>
+    <a href="dashboard.html" class="btn btn-light btn-sm">Back to Dashboard</a>
+  </div>
+</nav>
+
+<!-- Hero Image -->
+<section class="hero-image">
+  <div class="overlay">
+    <h1 class="fw-bold">Patient Medical Report</h1>
+    <p class="lead">Retrieve and review patient medical details</p>
+  </div>
+</section>
+
+<!-- Search Form -->
+<section class="container my-5">
+  <div class="card p-4 shadow-sm mb-5">
+    <h4 class="text-primary mb-3">Search Patient</h4>
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Enter Patient ID or Name</label>
+        <input type="text" class="form-control" placeholder="e.g. P1234 or John Doe">
+      </div>
+      <button class="btn btn-primary w-100">Search</button>
+    </form>
+  </div>
+
+  <!-- Medical Report Section -->
+  <div class="card p-4 shadow-sm">
+    <h4 class="text-primary mb-3">Patient Medical Report</h4>
+
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <p><strong>Patient ID:</strong> P1234</p>
+      </div>
+      <div class="col-md-6">
+        <p><strong>Name:</strong> John Doe</p>
+      </div>
+    </div>
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <p><strong>Age:</strong> 30</p>
+      </div>
+      <div class="col-md-6">
+        <p><strong>Gender:</strong> Male</p>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <p><strong>Diagnosis:</strong> Malaria and mild dehydration</p>
+    </div>
+
+    <!-- Medicine Recommendation Section -->
+    <div class="mb-3">
+      <label class="form-label fw-bold text-primary">Prescribed Medicine:</label>
+      <textarea class="form-control" rows="4" placeholder="Write or list the recommended medicines for this patient..."></textarea>
+    </div>
+
+    <!-- Doctor's Notes Section -->
+    <div class="mb-3">
+      <label class="form-label fw-bold text-primary">Doctor's Notes:</label>
+      <textarea class="form-control" rows="3" placeholder="Additional notes, instructions, or observations..."></textarea>
+    </div>
+
+    <!-- Signature Section -->
+    <div class="signature">
+      <div>
+        <div class="signature-line">Doctor's Signature</div>
+      </div>
+      <div>
+        <div class="signature-line">Date</div>
+      </div>
+    </div>
+
+   <div class="text-end mt-4">
+  <button class="btn btn-success" onclick="saveReport()">Save Report</button>
+  <button class="btn btn-secondary" onclick="printReport()">Print Report</button>
+</div>
+
+<script>
+  function saveReport() {
+    alert("Your report has been saved successfully!");
+  }
+
+  function printReport() {
+    alert("Your report is ready to print!");
+    // Optional: You can actually open the print dialog with window.print()
+    // window.print();
+  }
+</script>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3">
+  © 2025 Iganga Public Hospital | Patient Reports
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
